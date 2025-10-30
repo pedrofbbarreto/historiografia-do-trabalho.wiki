@@ -1,0 +1,1 @@
+Bem vindo à wiki sobre a historiografia do mundo do trabalho no Brasil.
